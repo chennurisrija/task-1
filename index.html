@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intermediate HTML CSS JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Intermediate HTML, CSS & JavaScript Project</h1>
+    </header>
+
+    <!-- Navigation (Flexbox) -->
+    <nav class="navbar">
+        <a href="#contact">Contact</a>
+        <a href="#skills">Skills</a>
+        <a href="#todo">To-Do List</a>
+    </nav>
+
+    <!-- Contact Form -->
+    <section id="contact" class="container">
+
+        <h2>Contact Form</h2>
+
+        <form id="contactForm">
+
+            <label>Name</label>
+            <input type="text" id="name" placeholder="Enter your name">
+
+            <label>Email</label>
+            <input type="email" id="email" placeholder="Enter your email">
+
+            <label>Phone Number</label>
+            <input type="tel" id="phone" placeholder="Enter your phone number">
+
+            <label>Subject</label>
+            <input type="text" id="subject" placeholder="Enter subject">
+
+            <label>Message</label>
+            <textarea id="message" rows="5" placeholder="Write your message"></textarea>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+        <p id="error"></p>
+
+    </section>
+
+    <!-- Responsive Grid -->
+    <section id="skills" class="skills">
+
+        <h2>Technologies</h2>
+
+        <div class="grid">
+
+            <div class="card">HTML</div>
+            <div class="card">CSS</div>
+            <div class="card">JavaScript</div>
+            <div class="card">Flexbox</div>
+            <div class="card">CSS Grid</div>
+            <div class="card">Responsive Design</div>
+
+        </div>
+
+    </section>
+
+    <!-- To-Do List -->
+    <section id="todo" class="todo">
+
+        <h2>To-Do List</h2>
+
+        <input type="text" id="taskInput" placeholder="Enter a task">
+
+        <button onclick="addTask()">Add Task</button>
+
+        <ul id="taskList"></ul>
+
+    </section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
